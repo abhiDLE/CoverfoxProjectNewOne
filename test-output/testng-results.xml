@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[reading data url from properties file]]>
+    </line>
+    <line>
+      <![CDATA[launching browser]]>
+    </line>
+    <line>
+      <![CDATA[Click on gender ]]>
+    </line>
+    <line>
+      <![CDATA[click on nextButton on Health Plan Page]]>
+    </line>
+    <line>
+      <![CDATA[reading data from excel]]>
+    </line>
+    <line>
+      <![CDATA[click on nextButton member Details Page]]>
+    </line>
+    <line>
+      <![CDATA[reading data from excel]]>
+    </line>
+    <line>
+      <![CDATA[Enter Pincode]]>
+    </line>
+    <line>
+      <![CDATA[reading data from excel]]>
+    </line>
+    <line>
+      <![CDATA[Enter mobileNumber]]>
+    </line>
+    <line>
+      <![CDATA[click on continue button addressDetailsPage]]>
+    </line>
+    <line>
+      <![CDATA[Plans are matching TC Passed]]>
+    </line>
+    <line>
+      <![CDATA[TestValidateCoverfoxPlan is sucess]]>
+    </line>
+    <line>
+      <![CDATA[closing browser]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-12-23T15:44:42 IST" name="Suite" finished-at="2025-12-23T15:44:56 IST" duration-ms="14379">
+    <groups>
+    </groups>
+    <test started-at="2025-12-23T15:44:42 IST" name="Test" finished-at="2025-12-23T15:44:56 IST" duration-ms="14379">
+      <class name="com.CoverfoxNew.TestNg.CoverfoxTestUsingTestNG">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:com.CoverfoxNew.TestNg.CoverfoxTestUsingTestNG@3b0090a4]" started-at="2025-12-23T15:44:42 IST" name="launchBrowser" finished-at="2025-12-23T15:44:47 IST" duration-ms="4942" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[reading data url from properties file]]>
+            </line>
+            <line>
+              <![CDATA[launching browser]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method is-config="true" signature="CoverfoxPreCondition()[pri:0, instance:com.CoverfoxNew.TestNg.CoverfoxTestUsingTestNG@3b0090a4]" started-at="2025-12-23T15:44:47 IST" name="CoverfoxPreCondition" finished-at="2025-12-23T15:44:55 IST" duration-ms="8381" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Click on gender ]]>
+            </line>
+            <line>
+              <![CDATA[click on nextButton on Health Plan Page]]>
+            </line>
+            <line>
+              <![CDATA[reading data from excel]]>
+            </line>
+            <line>
+              <![CDATA[click on nextButton member Details Page]]>
+            </line>
+            <line>
+              <![CDATA[reading data from excel]]>
+            </line>
+            <line>
+              <![CDATA[Enter Pincode]]>
+            </line>
+            <line>
+              <![CDATA[reading data from excel]]>
+            </line>
+            <line>
+              <![CDATA[Enter mobileNumber]]>
+            </line>
+            <line>
+              <![CDATA[click on continue button addressDetailsPage]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- CoverfoxPreCondition -->
+        <test-method signature="ValidateCoverfoxPlan()[pri:0, instance:com.CoverfoxNew.TestNg.CoverfoxTestUsingTestNG@3b0090a4]" started-at="2025-12-23T15:44:55 IST" name="ValidateCoverfoxPlan" finished-at="2025-12-23T15:44:56 IST" duration-ms="700" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Plans are matching TC Passed]]>
+            </line>
+            <line>
+              <![CDATA[TestValidateCoverfoxPlan is sucess]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- ValidateCoverfoxPlan -->
+        <test-method is-config="true" signature="CloseBrowser()[pri:0, instance:com.CoverfoxNew.TestNg.CoverfoxTestUsingTestNG@3b0090a4]" started-at="2025-12-23T15:44:56 IST" name="CloseBrowser" finished-at="2025-12-23T15:44:56 IST" duration-ms="260" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[closing browser]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- CloseBrowser -->
+      </class> <!-- com.CoverfoxNew.TestNg.CoverfoxTestUsingTestNG -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

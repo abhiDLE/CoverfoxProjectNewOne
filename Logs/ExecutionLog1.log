@@ -1,0 +1,11 @@
+2025-12-25 17:19:27,175 [main] INFO VelocityMaven - Welcome to coverfox testing
+2025-12-25 17:25:07,919 [main] INFO VelocityMaven - Welcome to coverfox testing
+2025-12-25 17:25:13,147 [main] WARN VelocityMaven - launching browser
+2025-12-25 17:25:14,385 [main] INFO VelocityMaven - click on gender button 
+2025-12-25 17:25:15,001 [main] INFO VelocityMaven - click on nextButtonOnHealthPlanPage button 
+2025-12-25 17:25:17,007 [main] INFO VelocityMaven - selecting drop down 
+2025-12-25 17:25:17,132 [main] INFO VelocityMaven - click on nextButtonOnMemberDetailsPage button 
+2025-12-25 17:25:17,696 [main] INFO VelocityMaven - Enter pinCode 
+2025-12-25 17:25:17,932 [main] INFO VelocityMaven - Enter mobileNumber 
+2025-12-25 17:25:18,020 [main] INFO VelocityMaven - click on nextButtonOnAddressDetailsPage button 
+2025-12-25 17:25:22,126 [main] WARN VelocityMaven - closing the browser
